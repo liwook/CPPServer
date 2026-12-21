@@ -69,3 +69,7 @@ WebSocket 可使用 `code/server_v21/src/websocket/test.html` 测试，使用前
 主从多线程模型由多个 Reactor 线程组成。MainReactor 负责处理客户端连接的 Accept 事件，连接建立成功后将新创建的连接注册到任一 SubReactor。再由 SubReactor 分配线程池中的 I/O 线程与其连接绑定，它将负责连接生命周期内所有的 I/O 事件。
 
 ![主从Reactor模型](./docs/assets/14_1.png)
+
+## 许可证
+
+本项目采用 [MIT 协议](./LICENSE)。
